@@ -1,0 +1,17 @@
+{
+  "library": {
+    "name": "Webflow Code Components",
+    "components": [
+      "./src/**/*.webflow.@(js|jsx|mjs|ts|tsx)"
+    ],
+    "id": "webflow-code-lib",
+    "description": "A collection of interactive React components for Webflow"
+  },
+  "telemetry": {
+    "global": {
+      "allowTelemetry": true,
+      "lastPrompted": 1761144247661,
+      "version": "1.8.46"
+    }
+  }
+}
